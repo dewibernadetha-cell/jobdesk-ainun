@@ -98,3 +98,5 @@ body{background:#FFD3E3;font-family:'Fredoka','Baloo 2','Trebuchet MS','Segoe UI
 .mlink,.docb{display:inline-block;margin:0 6px 8px 0;text-decoration:none;font-size:13px}.mlink{color:#B30E22;font-weight:600;margin:0 0 8px 46px}
 .mch{margin:16px 0 4px;color:#B30E22;font-size:17px}
 .tab.wr{border-color:#18A34A;color:#0d6b33}.tab.wr.on{background:#18A34A;color:#fff}
+.shots{margin:4px 0 12px 46px;display:flex;flex-direction:column;gap:8px}.shots img{max-width:100%;border:2px solid #F3B5CA;border-radius:10px;cursor:zoom-in;background:#fff}
+.zoom{display:none;position:fixed;inset:0;z-index:99;background:rgba(40,10,20,.85);align-items:center;justify-content:center;cursor:zoom-out}.zoom.show{display:flex}.zoom img{max-width:96vw;max-height:94vh;border-radius:8px;background:#fff}

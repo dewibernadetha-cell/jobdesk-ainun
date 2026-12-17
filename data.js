@@ -140,3 +140,13 @@ var WEBREKON={t:'Manual web rekon mutasi bank vs GL Odoo',g:'panduan memakai web
 {h:'11. Masalah umum dan solusi',i:[
 {t:'table',x:[['Masalah','Penyebab','Solusi'],['Popup login tidak muncul','Popup diblokir browser','Izinkan popup untuk alamat web, lalu klik Masuk lagi.'],['Banner "Sesi Google habis"','Akses Google Sheets sudah lewat 1 jam','Klik Lanjutkan.'],['Data bank atau unit tertentu kosong','Spreadsheet belum dibagikan ke akunmu','Tombol akun, Akses Spreadsheet, Minta akses. Setelah diberi, Cek ulang lalu F5.'],['Kolom tidak bisa diisi, tombol upload tidak ada','Peranmu Viewer','Minta Admin mengubah peran menjadi Editor.'],['Chip Export Sheets merah atau export gagal','Tidak punya akses Editor ke spreadsheet tujuan, atau sesi Google habis','Cek Akses Spreadsheet, klik Lanjutkan bila ada banner, lalu Export sekarang.'],['Muncul pesan galat saat masuk','Gangguan sementara','Muat ulang halaman. Jika masih muncul, kirim tangkapan layar ke Admin.'],['Halaman 404 atau tampilan tidak berubah','Web sedang diperbarui','Tunggu 1 sampai 2 menit, lalu tekan Ctrl + Shift + R.'],['Angka belum berubah setelah upload GL','Upload belum selesai atau jenis file salah','Cek kartu GL (jumlah baris dan waktu upload), tekan F5, ulangi upload pada kartu yang benar.']]}]}
 ]};
+var IMG={
+upload:{2:[28],3:[35],4:[13],5:[37,5],6:[33],7:[42]},
+transfer:{1:[6],4:[1],6:[19],7:[25]},
+plot:{1:[24],2:[32],3:[12],4:[16],6:[10],9:[50,22,46]},
+rekon:{top:[15],1:[2],3:[36],end:[8]},
+paid:{top:[21],1:[41],3:[40],5:[30],6:[27],7:[38],8:[39],10:[3]},
+wsloan:{top:[29],2:[26]},
+alt:{top:[45],2:[9]},
+loan:{1:[34],3:[43],4:[17],5:[7],7:[44],8:[23],9:[11,20],10:[4],11:[47],12:[48],13:[14,18,49,31]}
+};
