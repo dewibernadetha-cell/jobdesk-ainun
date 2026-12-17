@@ -94,3 +94,5 @@ html,body{margin:0;height:100%;overflow:hidden;background:#FFD3E3;font-family:'F
 .card.manual.big{left:130px;right:130px;top:218px;height:654px;z-index:6;padding:20px 28px}
 .card.big .st p,.card.big .mp,.card.big .sub{font-size:15.5px}.card.big .mnote{font-size:14.5px}
 .tab{white-space:nowrap}.tab.wr{white-space:nowrap}
+
+.mid{position:absolute;left:50%;top:0;width:1440px;height:100%;margin-left:-720px;pointer-events:none}.mid .o{z-index:3}

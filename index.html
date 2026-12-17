@@ -13,12 +13,7 @@
   <div class="frame"></div>
   <div class="snow" id="snow"></div>
 
-  <img class="o" src="img/lights.png" alt="" style="left:10px;top:12px;width:250px">
-  <img class="o" src="img/lights.png" alt="" style="left:250px;top:12px;width:250px">
-  <img class="o" src="img/lights.png" alt="" style="left:490px;top:12px;width:250px">
-  <img class="o" src="img/lights.png" alt="" style="left:730px;top:12px;width:250px">
-  <img class="o" src="img/lights.png" alt="" style="left:970px;top:12px;width:250px">
-  <img class="o" src="img/lights.png" alt="" style="left:1190px;top:12px;width:250px">
+  <div class="o" style="left:0;right:0;top:12px;height:94px;background:url(img/lights.png) repeat-x 0 0/315px auto"></div>
   <img class="o" src="img/holly.png" alt="" style="left:16px;top:6px;width:170px;transform:rotate(-12deg)">
   <img class="o" src="img/holly.png" alt="" style="left:170px;top:2px;width:120px;transform:rotate(8deg)">
   <img class="o" src="img/holly.png" alt="" style="left:316px;top:0;width:100px;transform:rotate(-6deg)">
@@ -34,8 +29,6 @@
   <img class="o sway d3" src="img/h_blue.png" alt="" style="right:120px;top:60px;width:58px">
   <img class="o sway d2" src="img/h_red.png" alt="" style="right:52px;top:56px;width:60px">
   <img class="o sway" src="img/h_green.png" alt="" style="right:80px;top:250px;width:50px">
-  <img class="o" src="img/hat.png" alt="" style="left:420px;top:50px;width:92px;transform:rotate(-14deg);z-index:4">
-  <img class="o" src="img/holly2.png" alt="" style="right:430px;top:112px;width:50px;z-index:4">
 
   <div class="sign">
     <span class="mc">MERRY CHRISTMAS</span>
@@ -58,11 +51,10 @@
 
   <section class="card" id="card"></section>
 
-  <img class="o" src="img/cloud.png" alt="" style="left:-30px;bottom:-14px;width:420px">
-  <img class="o" src="img/cloud.png" alt="" style="left:370px;bottom:-22px;width:420px">
-  <img class="o" src="img/cloud.png" alt="" style="left:740px;bottom:-14px;width:420px">
-  <img class="o" src="img/cloud.png" alt="" style="right:-30px;bottom:-22px;width:420px">
-  <img class="o bob" src="img/santa.png" alt="" style="left:8px;bottom:6px;width:210px">
+  <div class="o" style="left:0;right:0;bottom:-18px;height:190px;background:url(img/cloud.png) repeat-x 0 100%/420px auto"></div>
+  <div class="mid">
+  <img class="o" src="img/hat.png" alt="" style="left:420px;top:50px;width:92px;transform:rotate(-14deg);z-index:4">
+  <img class="o" src="img/holly2.png" alt="" style="left:960px;top:112px;width:50px;z-index:4">
   <img class="o" src="img/gift1.png" alt="" style="left:262px;bottom:20px;width:92px">
   <img class="o" src="img/sack.png" alt="" style="left:352px;bottom:20px;width:140px">
   <img class="o" src="img/gift2.png" alt="" style="left:490px;bottom:20px;width:84px">
@@ -74,6 +66,8 @@
   <img class="o" src="img/gift1.png" alt="" style="left:958px;bottom:20px;width:90px">
   <img class="o" src="img/sack.png" alt="" style="left:1044px;bottom:20px;width:104px">
   <img class="o" src="img/star.png" alt="" style="left:1180px;bottom:150px;width:34px">
+  </div>
+  <img class="o bob" src="img/santa.png" alt="" style="left:8px;bottom:6px;width:210px">
   <img class="o bob d2" src="img/snowman.png" alt="" style="right:8px;bottom:6px;width:200px">
   <img class="o" src="img/gift2.png" alt="" style="right:238px;bottom:20px;width:84px">
   <img class="o" src="img/snow_pink.png" alt="" style="right:330px;bottom:120px;width:34px">
@@ -82,7 +76,7 @@
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="mbox"><img class="msanta" src="img/santa.png" alt=""><h3 id="mtitle"></h3><p class="mmsg" id="mmsg"></p><div class="mdone"><b id="mtask"></b><span id="mtime"></span></div><button class="mok" id="mok">Oke</button></div></div>
 <script src="config.js"></script><script src="data.js"></script><script src="app.js"></script>
 <script>
-(function(){var s=document.getElementById('stage');function fit(){var k=Math.min(innerWidth/1440,innerHeight/900);s.style.transform='translate(-50%,-50%) scale('+k+')'}fit();addEventListener('resize',fit)})();
+(function(){var s=document.getElementById('stage');function fit(){var k=Math.min(innerWidth/1440,innerHeight/900),W=Math.max(1440,innerWidth/k);s.style.width=W+'px';s.style.transform='translate(-50%,-50%) scale('+k+')'}fit();addEventListener('resize',fit)})();
 </script>
 </body>
 </html>
